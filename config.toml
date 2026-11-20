@@ -1,8 +1,13 @@
 # baseURL = "https://salopst.github.io/"
-# baseURL = "https://stephen.yearl.us/"
-baseURL = "http://localhost:1313/"
+# baseURL = "http://localhost:1313/"
+baseURL = "https://stephen.yearl.us/"
 
-# enableRobotsTXT = true
+
+
+enableRobotsTXT = true
+
+[security]
+  allowContent = ['.*']
 
 title   = "yearl.us"
 languageCode = "en-us"
@@ -183,9 +188,9 @@ posts = ":slug/"
     #  name = "github"
     #  url  = "https://github.com/salopst"
 
-    #[[params.social]]
-    #  name = "linkedin"
-    #  url  = "https://www.linkedin.com/"
+    [[params.social]]
+     name = "linkedin"
+      url  = "https://www.linkedin.com/stephen.yearl"
 
    #[[params.social]]
    #  name = "stackoverflow"

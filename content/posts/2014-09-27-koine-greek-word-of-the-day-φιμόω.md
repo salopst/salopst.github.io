@@ -7,7 +7,6 @@ slug: koine-greek-word-of-the-day-φιμόω
 title: 'Koinē Greek Word of the Day: φιμόω'
 wordpress_id: 705
 categories:
-categories:
 - Language
 tags:
 - Greek

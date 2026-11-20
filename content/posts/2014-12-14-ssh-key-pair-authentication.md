@@ -5,7 +5,6 @@ comments: true
 date: 2014-12-14T13:20:54+00:00
 lastMod: 2021-09-21T02:22:00+01:00
 layout: post
-categories:
 slug: ssh-key-pair-authentication
 title: SSH key pair authentication
 wordpress_id: 1391
