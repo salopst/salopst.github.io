@@ -10,10 +10,6 @@
   path = themes/hello-friend-ng 
   url = https://github.com/rhazdon/hugo-theme-hello-friend-ng
 
-[submodule "themes/meme"]
-	path = themes/meme
-	url = https://github.com/reuixiy/hugo-theme-meme.git
-
 # for the laters
 #
 # [submodule "assets/vendor/bootstrap"]

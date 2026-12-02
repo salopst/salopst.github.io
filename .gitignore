@@ -75,3 +75,10 @@ Temporary Items
 
 # Local Netlify folder
 .netlify
+
+# Hugo build output and local tooling
+/public/
+/resources/_gen/
+.hugo_build.lock
+/node_modules/
+.DS_Store
